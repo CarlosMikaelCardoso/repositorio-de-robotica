@@ -1,0 +1,9 @@
+no_desvio_obstaculos:
+  ros__parameters:
+    distancia_segura_m: 0.55
+    vel_linear_mps: 0.22
+    vel_angular_rps: 0.70
+
+no_telemetria:
+  ros__parameters:
+    intervalo_relatorio_s: 2.0
