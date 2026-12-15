@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Arduino / PlatformIO / ESP-IDF
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+
+# ROS 2 (colcon)
+install/
+log/
+
+# TinyML / Datasets temporarios
+*.h5
+*.keras
+.ipynb_checkpoints/
+
+# Ambientes e segredos locais
+.env
+.env.local
+
+# Editores e SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
