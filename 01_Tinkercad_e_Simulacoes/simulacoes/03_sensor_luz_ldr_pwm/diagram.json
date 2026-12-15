@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "Repositorio de Robotica",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-photoresistor-sensor", "id": "ldr1", "top": -140, "left": 20, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -120, "left": 220, "attrs": { "color": "blue" } },
+    { "type": "wokwi-resistor", "id": "r_led", "top": -60, "left": 210, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "ldr1:VCC", "uno:5V", "red", [] ],
+    [ "ldr1:GND", "uno:GND.1", "black", [] ],
+    [ "ldr1:AO", "uno:A0", "orange", [] ],
+    [ "uno:9", "r_led:1", "blue", [] ],
+    [ "r_led:2", "led1:A", "blue", [] ],
+    [ "led1:C", "uno:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}
